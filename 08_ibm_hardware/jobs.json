@@ -1,0 +1,191 @@
+{
+  "PDvsDD__ibm_fez__none": {
+    "job_id": "dc4osimq4uuc73a978b0",
+    "mitigation": "none",
+    "backend": "ibm_fez",
+    "configuration": "valsel",
+    "variant_per_fold": [
+      "full",
+      "L1",
+      "full",
+      "L1",
+      "full"
+    ],
+    "depth_per_fold": [
+      73,
+      25,
+      73,
+      25,
+      73
+    ],
+    "ops_per_fold": [
+      {
+        "rz": 212,
+        "sx": 120,
+        "cz": 27,
+        "measure": 8,
+        "x": 4,
+        "barrier": 1
+      },
+      {
+        "rz": 68,
+        "sx": 40,
+        "cz": 9,
+        "measure": 8,
+        "barrier": 1
+      },
+      {
+        "rz": 212,
+        "sx": 120,
+        "cz": 27,
+        "measure": 8,
+        "x": 4,
+        "barrier": 1
+      },
+      {
+        "rz": 68,
+        "sx": 40,
+        "cz": 9,
+        "measure": 8,
+        "barrier": 1
+      },
+      {
+        "rz": 212,
+        "sx": 120,
+        "cz": 27,
+        "measure": 8,
+        "x": 4,
+        "barrier": 1
+      }
+    ],
+    "n_circuits": 390,
+    "n_pubs": 5,
+    "per_fold": null
+  },
+  "PDvsDD__ibm_fez__trex": {
+    "job_id": "dc4osjdhdvas73bq3n2g",
+    "mitigation": "trex",
+    "backend": "ibm_fez",
+    "configuration": "valsel",
+    "variant_per_fold": [
+      "full",
+      "L1",
+      "full",
+      "L1",
+      "full"
+    ],
+    "depth_per_fold": [
+      73,
+      25,
+      73,
+      25,
+      73
+    ],
+    "ops_per_fold": [
+      {
+        "rz": 212,
+        "sx": 120,
+        "cz": 27,
+        "measure": 8,
+        "x": 4,
+        "barrier": 1
+      },
+      {
+        "rz": 68,
+        "sx": 40,
+        "cz": 9,
+        "measure": 8,
+        "barrier": 1
+      },
+      {
+        "rz": 212,
+        "sx": 120,
+        "cz": 27,
+        "measure": 8,
+        "x": 4,
+        "barrier": 1
+      },
+      {
+        "rz": 68,
+        "sx": 40,
+        "cz": 9,
+        "measure": 8,
+        "barrier": 1
+      },
+      {
+        "rz": 212,
+        "sx": 120,
+        "cz": 27,
+        "measure": 8,
+        "x": 4,
+        "barrier": 1
+      }
+    ],
+    "n_circuits": 390,
+    "n_pubs": 5,
+    "per_fold": null
+  },
+  "PDvsDD__ibm_fez__zne__n20": {
+    "job_id": "dc4pd6ts2omc738fpb40",
+    "mitigation": "zne",
+    "backend": "ibm_fez",
+    "configuration": "valsel",
+    "variant_per_fold": [
+      "full",
+      "L1",
+      "full",
+      "L1",
+      "full"
+    ],
+    "depth_per_fold": [
+      73,
+      25,
+      73,
+      25,
+      73
+    ],
+    "ops_per_fold": [
+      {
+        "rz": 212,
+        "sx": 120,
+        "cz": 27,
+        "measure": 8,
+        "x": 4,
+        "barrier": 1
+      },
+      {
+        "rz": 68,
+        "sx": 40,
+        "cz": 9,
+        "measure": 8,
+        "barrier": 1
+      },
+      {
+        "rz": 212,
+        "sx": 120,
+        "cz": 27,
+        "measure": 8,
+        "x": 4,
+        "barrier": 1
+      },
+      {
+        "rz": 68,
+        "sx": 40,
+        "cz": 9,
+        "measure": 8,
+        "barrier": 1
+      },
+      {
+        "rz": 212,
+        "sx": 120,
+        "cz": 27,
+        "measure": 8,
+        "x": 4,
+        "barrier": 1
+      }
+    ],
+    "n_circuits": 100,
+    "n_pubs": 5,
+    "per_fold": 20
+  }
+}
