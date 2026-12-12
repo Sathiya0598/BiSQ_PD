@@ -1,0 +1,24 @@
+\begin{tabular}{llllrrrrrrrrrrrrrrr}
+\toprule
+task & model & configuration & chosen\_per\_fold & accuracy\_mean & accuracy\_sd & accuracy\_pooled & balanced\_accuracy\_mean & balanced\_accuracy\_sd & balanced\_accuracy\_pooled & f1\_mean & f1\_sd & f1\_pooled & auc\_mean & auc\_sd & auc\_pooled & mcc\_mean & mcc\_sd & mcc\_pooled \\
+\midrule
+PDvsHC & BiSQ-Net (proposed) & validation-selected (reported) & L2, full, L2, full, L1 & 0.864800 & 0.027600 & 0.864800 & 0.850200 & 0.020100 & 0.849800 & 0.820700 & 0.027600 & 0.820100 & 0.931100 & 0.024800 & 0.915000 & 0.657500 & 0.045300 & 0.648900 \\
+PDvsHC & BiSQ-Net (proposed) & fixed: 3 layers, dense encoding & full, full, full, full, full & 0.867600 & 0.022900 & 0.867600 & 0.851500 & 0.026200 & 0.851600 & 0.823200 & 0.024400 & 0.823100 & 0.922400 & 0.019500 & 0.909500 & 0.661400 & 0.046500 & 0.654300 \\
+PDvsHC & Classical twin & validation-selected (reported) & L2, L1, L1, L1, L2 & 0.833800 & 0.044900 & 0.833800 & 0.834100 & 0.034100 & 0.834400 & 0.790100 & 0.044800 & 0.788700 & 0.917600 & 0.023400 & 0.904200 & 0.606200 & 0.075500 & 0.598600 \\
+PDvsHC & Classical twin & fixed: 3 layers, dense encoding & full, full, full, full, full & 0.816900 & 0.026700 & 0.816900 & 0.823300 & 0.017600 & 0.823500 & 0.771900 & 0.024200 & 0.771700 & 0.913200 & 0.023800 & 0.894900 & 0.574300 & 0.036000 & 0.571300 \\
+PDvsHC & Ring VQC & validation-selected (reported) & full, full, L2, full, L1 & 0.881700 & 0.029000 & 0.881700 & 0.847200 & 0.036900 & 0.847100 & 0.834900 & 0.033600 & 0.834900 & 0.926600 & 0.039700 & 0.918700 & 0.678100 & 0.059700 & 0.671300 \\
+PDvsHC & Ring VQC & fixed: 3 layers & full, full, full, full, full & 0.881700 & 0.029000 & 0.881700 & 0.860900 & 0.042000 & 0.860700 & 0.838600 & 0.035000 & 0.838900 & 0.921800 & 0.039200 & 0.910500 & 0.688000 & 0.063200 & 0.682400 \\
+PDvsDD & BiSQ-Net (proposed) & validation-selected (reported) & full, L1, full, L1, full & 0.725600 & 0.068600 & 0.725600 & 0.702900 & 0.069800 & 0.703200 & 0.689300 & 0.072700 & 0.688300 & 0.758000 & 0.056900 & 0.748400 & 0.387400 & 0.140700 & 0.384700 \\
+PDvsDD & BiSQ-Net (proposed) & fixed: 3 layers, dense encoding & full, full, full, full, full & 0.710300 & 0.084900 & 0.710300 & 0.681900 & 0.092200 & 0.682000 & 0.670600 & 0.092200 & 0.669500 & 0.735300 & 0.076600 & 0.729500 & 0.348400 & 0.181700 & 0.345700 \\
+PDvsDD & Classical twin & validation-selected (reported) & L1, L1, L1, L1, L1 & 0.723100 & 0.023800 & 0.723100 & 0.693800 & 0.027200 & 0.693600 & 0.681900 & 0.027000 & 0.682100 & 0.751500 & 0.041000 & 0.742000 & 0.370600 & 0.052300 & 0.369600 \\
+PDvsDD & Classical twin & fixed: 3 layers, dense encoding & full, full, full, full, full & 0.723100 & 0.039400 & 0.723100 & 0.709200 & 0.045100 & 0.709100 & 0.689500 & 0.043100 & 0.689600 & 0.774100 & 0.065500 & 0.756900 & 0.393100 & 0.086400 & 0.392000 \\
+PDvsDD & Ring VQC & validation-selected (reported) & full, L2, full, full, full & 0.730800 & 0.036300 & 0.730800 & 0.701500 & 0.044500 & 0.701700 & 0.689600 & 0.040100 & 0.690300 & 0.735500 & 0.054400 & 0.730000 & 0.386600 & 0.082500 & 0.385600 \\
+PDvsDD & Ring VQC & fixed: 3 layers & full, full, full, full, full & 0.715400 & 0.026100 & 0.715400 & 0.683000 & 0.018900 & 0.683100 & 0.672400 & 0.021700 & 0.672600 & 0.730800 & 0.049800 & 0.725800 & 0.351900 & 0.041600 & 0.350000 \\
+3class & BiSQ-Net (proposed) & validation-selected (reported) & full, L2, L1, full, full & 0.646100 & 0.024400 & 0.646100 & 0.620200 & 0.052300 & 0.620000 & 0.596200 & 0.043300 & 0.597300 & 0.797600 & 0.036400 & 0.792100 & 0.410300 & 0.054500 & 0.409500 \\
+3class & BiSQ-Net (proposed) & fixed: 3 layers, dense encoding & full, full, full, full, full & 0.633400 & 0.036200 & 0.633300 & 0.622500 & 0.050400 & 0.622200 & 0.593100 & 0.045500 & 0.593800 & 0.795600 & 0.026100 & 0.790800 & 0.405500 & 0.058600 & 0.403900 \\
+3class & Classical twin & validation-selected (reported) & L1, L1, full, L2, L2 & 0.644200 & 0.059400 & 0.643900 & 0.646900 & 0.081100 & 0.645900 & 0.601600 & 0.070200 & 0.604800 & 0.812500 & 0.023400 & 0.803100 & 0.428400 & 0.101600 & 0.426400 \\
+3class & Classical twin & fixed: 3 layers, dense encoding & full, full, full, full, full & 0.622700 & 0.055700 & 0.622600 & 0.633500 & 0.073500 & 0.632400 & 0.587000 & 0.057800 & 0.591100 & 0.804800 & 0.037000 & 0.796500 & 0.407200 & 0.094000 & 0.404900 \\
+3class & Ring VQC & validation-selected (reported) & full, L2, L2, L2, full & 0.684500 & 0.024800 & 0.684400 & 0.709100 & 0.046700 & 0.708700 & 0.668200 & 0.038000 & 0.669700 & 0.832300 & 0.018700 & 0.830200 & 0.504300 & 0.045900 & 0.501200 \\
+3class & Ring VQC & fixed: 3 layers & full, full, full, full, full & 0.650500 & 0.060000 & 0.650300 & 0.670600 & 0.088500 & 0.670100 & 0.631800 & 0.076800 & 0.634200 & 0.805500 & 0.041700 & 0.805500 & 0.446000 & 0.111600 & 0.444500 \\
+\bottomrule
+\end{tabular}

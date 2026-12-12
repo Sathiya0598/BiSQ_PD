@@ -1,0 +1,10 @@
+task,register,shapley_auc,shapley_f1
+PDvsHC,dom,0.1013,0.0921
+PDvsHC,nms,0.217,0.2242
+PDvsHC,nondom,0.0968,0.0663
+PDvsDD,dom,0.0594,0.0561
+PDvsDD,nms,0.1178,0.1331
+PDvsDD,nondom,0.0711,0.0846
+3class,dom,0.0553,0.072
+3class,nms,0.1655,0.1869
+3class,nondom,0.0713,0.0914

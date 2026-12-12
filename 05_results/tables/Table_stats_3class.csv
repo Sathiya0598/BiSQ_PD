@@ -1,0 +1,11 @@
+comparison,mcnemar_n01,mcnemar_n10,mcnemar_p,auc_ref,auc_other,delong_p,f1_ref,f1_other,wilcoxon_p,mcnemar_p_holm,delong_p_holm,wilcoxon_p_holm
+BiSQ-Net (proposed) vs LR,31,52,0.0275,0.8013,0.8208,0.1594,0.5962,0.6537,0.125,0.1652,0.4793,0.875
+BiSQ-Net (proposed) vs SVM,31,51,0.0352,0.8013,0.8295,0.0209,0.5962,0.6146,0.3125,0.1762,0.1463,0.9375
+BiSQ-Net (proposed) vs RF,33,63,0.0029,0.8013,0.831,0.0122,0.5962,0.629,0.1875,0.023,0.122,0.875
+BiSQ-Net (proposed) vs XGBoost,30,53,0.0152,0.8013,0.831,0.0174,0.5962,0.643,0.125,0.1066,0.1396,0.875
+BiSQ-Net (proposed) vs k-NN,49,56,0.5584,0.8013,0.7747,0.101,0.5962,0.5795,0.4375,1.0,0.4793,0.9375
+BiSQ-Net (proposed) vs SVM (all features),63,77,0.2718,0.8013,0.7997,0.9264,0.5962,0.5618,0.125,0.8155,1.0,0.875
+BiSQ-Net (proposed) vs XGBoost (all features),43,81,0.0008,0.8013,0.83,0.0959,0.5962,0.6534,0.0625,0.0074,0.4793,0.625
+BiSQ-Net (proposed) vs PQK-SVM,33,72,0.0002,0.8013,0.8345,0.0124,0.5962,0.6587,0.0625,0.0018,0.122,0.625
+BiSQ-Net (proposed) vs Ring VQC,44,62,0.0982,0.8013,0.8329,0.0349,0.5962,0.6682,0.0625,0.393,0.2091,0.625
+BiSQ-Net (proposed) vs Classical twin,45,44,1.0,0.8013,0.8047,0.7943,0.5962,0.6016,1.0,1.0,1.0,1.0

@@ -1,0 +1,66 @@
+\begin{tabular}{lllrrr}
+\toprule
+task & model & scenario & accuracy & f1 & auc \\
+\midrule
+PDvsHC & BiSQ-Net (proposed) & none & 0.864800 & 0.820100 & 0.915000 \\
+PDvsHC & BiSQ-Net (proposed) & no dominant wrist & 0.853500 & 0.802100 & 0.919500 \\
+PDvsHC & BiSQ-Net (proposed) & no non-dominant wrist & 0.873200 & 0.826700 & 0.912200 \\
+PDvsHC & BiSQ-Net (proposed) & no NMS questionnaire & 0.769000 & 0.694900 & 0.816500 \\
+PDvsHC & BiSQ-Net (proposed) & NMS only (no watches) & 0.876100 & 0.824100 & 0.885500 \\
+PDvsHC & Classical twin & none & 0.833800 & 0.788700 & 0.904200 \\
+PDvsHC & Classical twin & no dominant wrist & 0.819700 & 0.773000 & 0.890800 \\
+PDvsHC & Classical twin & no non-dominant wrist & 0.864800 & 0.822700 & 0.903100 \\
+PDvsHC & Classical twin & no NMS questionnaire & 0.811300 & 0.749800 & 0.838500 \\
+PDvsHC & Classical twin & NMS only (no watches) & 0.833800 & 0.784400 & 0.882700 \\
+PDvsHC & BiSQ-Net (fixed config.) & none & 0.867600 & 0.823100 & 0.909500 \\
+PDvsHC & BiSQ-Net (fixed config.) & no dominant wrist & 0.859200 & 0.816600 & 0.911500 \\
+PDvsHC & BiSQ-Net (fixed config.) & no non-dominant wrist & 0.859200 & 0.809700 & 0.904300 \\
+PDvsHC & BiSQ-Net (fixed config.) & no NMS questionnaire & 0.777500 & 0.707100 & 0.826800 \\
+PDvsHC & BiSQ-Net (fixed config.) & NMS only (no watches) & 0.856300 & 0.805100 & 0.881300 \\
+PDvsHC & BiSQ-Net (fixed config., no modality dropout) & none & 0.884500 & 0.839500 & 0.902400 \\
+PDvsHC & BiSQ-Net (fixed config., no modality dropout) & no dominant wrist & 0.873200 & 0.814300 & 0.894900 \\
+PDvsHC & BiSQ-Net (fixed config., no modality dropout) & no non-dominant wrist & 0.867600 & 0.792000 & 0.890400 \\
+PDvsHC & BiSQ-Net (fixed config., no modality dropout) & no NMS questionnaire & 0.802800 & 0.599300 & 0.775600 \\
+PDvsHC & BiSQ-Net (fixed config., no modality dropout) & NMS only (no watches) & 0.856300 & 0.758400 & 0.854200 \\
+PDvsDD & BiSQ-Net (proposed) & none & 0.725600 & 0.688300 & 0.748400 \\
+PDvsDD & BiSQ-Net (proposed) & no dominant wrist & 0.717900 & 0.678900 & 0.738400 \\
+PDvsDD & BiSQ-Net (proposed) & no non-dominant wrist & 0.705100 & 0.662200 & 0.736400 \\
+PDvsDD & BiSQ-Net (proposed) & no NMS questionnaire & 0.676900 & 0.630700 & 0.685800 \\
+PDvsDD & BiSQ-Net (proposed) & NMS only (no watches) & 0.710300 & 0.670800 & 0.700900 \\
+PDvsDD & Classical twin & none & 0.723100 & 0.682100 & 0.742000 \\
+PDvsDD & Classical twin & no dominant wrist & 0.717900 & 0.673400 & 0.736100 \\
+PDvsDD & Classical twin & no non-dominant wrist & 0.707700 & 0.660100 & 0.711700 \\
+PDvsDD & Classical twin & no NMS questionnaire & 0.705100 & 0.656300 & 0.691900 \\
+PDvsDD & Classical twin & NMS only (no watches) & 0.700000 & 0.661800 & 0.699800 \\
+PDvsDD & BiSQ-Net (fixed config.) & none & 0.710300 & 0.669500 & 0.729500 \\
+PDvsDD & BiSQ-Net (fixed config.) & no dominant wrist & 0.705100 & 0.663600 & 0.720400 \\
+PDvsDD & BiSQ-Net (fixed config.) & no non-dominant wrist & 0.720500 & 0.678500 & 0.734000 \\
+PDvsDD & BiSQ-Net (fixed config.) & no NMS questionnaire & 0.646200 & 0.593800 & 0.643100 \\
+PDvsDD & BiSQ-Net (fixed config.) & NMS only (no watches) & 0.707700 & 0.661600 & 0.708500 \\
+PDvsDD & BiSQ-Net (fixed config., no modality dropout) & none & 0.735900 & 0.698700 & 0.739200 \\
+PDvsDD & BiSQ-Net (fixed config., no modality dropout) & no dominant wrist & 0.725600 & 0.674200 & 0.716900 \\
+PDvsDD & BiSQ-Net (fixed config., no modality dropout) & no non-dominant wrist & 0.720500 & 0.668100 & 0.719600 \\
+PDvsDD & BiSQ-Net (fixed config., no modality dropout) & no NMS questionnaire & 0.676900 & 0.603300 & 0.654300 \\
+PDvsDD & BiSQ-Net (fixed config., no modality dropout) & NMS only (no watches) & 0.671800 & 0.613000 & 0.673900 \\
+3class & BiSQ-Net (proposed) & none & 0.646100 & 0.597300 & 0.792100 \\
+3class & BiSQ-Net (proposed) & no dominant wrist & 0.631100 & 0.594200 & 0.796400 \\
+3class & BiSQ-Net (proposed) & no non-dominant wrist & 0.646100 & 0.601200 & 0.791800 \\
+3class & BiSQ-Net (proposed) & no NMS questionnaire & 0.533000 & 0.479900 & 0.679800 \\
+3class & BiSQ-Net (proposed) & NMS only (no watches) & 0.605500 & 0.544300 & 0.748800 \\
+3class & Classical twin & none & 0.643900 & 0.604800 & 0.803100 \\
+3class & Classical twin & no dominant wrist & 0.611900 & 0.573800 & 0.812300 \\
+3class & Classical twin & no non-dominant wrist & 0.646100 & 0.605000 & 0.809600 \\
+3class & Classical twin & no NMS questionnaire & 0.535200 & 0.493300 & 0.709000 \\
+3class & Classical twin & NMS only (no watches) & 0.584200 & 0.491400 & 0.764200 \\
+3class & BiSQ-Net (fixed config.) & none & 0.633300 & 0.593800 & 0.790800 \\
+3class & BiSQ-Net (fixed config.) & no dominant wrist & 0.618300 & 0.574700 & 0.784400 \\
+3class & BiSQ-Net (fixed config.) & no non-dominant wrist & 0.620500 & 0.585100 & 0.789500 \\
+3class & BiSQ-Net (fixed config.) & no NMS questionnaire & 0.520300 & 0.474200 & 0.677800 \\
+3class & BiSQ-Net (fixed config.) & NMS only (no watches) & 0.597000 & 0.538400 & 0.744400 \\
+3class & BiSQ-Net (fixed config., no modality dropout) & none & 0.648200 & 0.607300 & 0.802500 \\
+3class & BiSQ-Net (fixed config., no modality dropout) & no dominant wrist & 0.648200 & 0.589500 & 0.774800 \\
+3class & BiSQ-Net (fixed config., no modality dropout) & no non-dominant wrist & 0.635400 & 0.576000 & 0.792700 \\
+3class & BiSQ-Net (fixed config., no modality dropout) & no NMS questionnaire & 0.586400 & 0.506100 & 0.705800 \\
+3class & BiSQ-Net (fixed config., no modality dropout) & NMS only (no watches) & 0.603400 & 0.504100 & 0.720900 \\
+\bottomrule
+\end{tabular}
