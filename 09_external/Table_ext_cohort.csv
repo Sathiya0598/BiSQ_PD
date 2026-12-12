@@ -1,0 +1,5 @@
+cohort,group,n,age,male_pct
+PADS (training),HC,79,62.9 +/- 12.5,36.708860759493675
+biostamp (external),HC,17,63.9 +/- 9.9,23.52941176470588
+PADS (training),PD,276,65.4 +/- 9.6,70.65217391304348
+biostamp (external),PD,17,66.4 +/- 11.3,58.82352941176471
