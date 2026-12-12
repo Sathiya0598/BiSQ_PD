@@ -1,0 +1,23 @@
+{
+  "n_subjects": 469,
+  "conditions": {
+    "Parkinson's": 276,
+    "Healthy": 79,
+    "Other Movement Disorders": 60,
+    "Essential Tremor": 28,
+    "Atypical Parkinsonism": 15,
+    "Multiple Sclerosis": 11
+  },
+  "groups": {
+    "PD": 276,
+    "DD": 114,
+    "HC": 79
+  },
+  "checksums": {
+    "checked": 200,
+    "mismatch": 0
+  },
+  "n_PDvsHC": 355,
+  "n_PDvsDD": 390,
+  "n_3class": 469
+}

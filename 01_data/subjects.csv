@@ -1,0 +1,470 @@
+subject_id,condition,group,age,age_at_diagnosis,height,weight,gender,handedness,kinship,kinship_first,alcohol_effect,dominant_wrist,nondominant_wrist,disease_duration
+001,Healthy,HC,56,56,173,78,male,right,True,True,Unknown,RightWrist,LeftWrist,0
+002,Other Movement Disorders,DD,81,69,193,104,male,right,False,False,No effect,RightWrist,LeftWrist,12
+003,Healthy,HC,45,45,170,78,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+004,Parkinson's,PD,67,63,161,90,female,right,False,False,No effect,RightWrist,LeftWrist,4
+005,Parkinson's,PD,75,65,172,86,male,left,False,False,Unknown,LeftWrist,RightWrist,10
+006,Parkinson's,PD,72,60,171,115,female,right,False,False,Unknown,RightWrist,LeftWrist,12
+007,Other Movement Disorders,DD,74,73,181,94,male,right,False,False,No effect,RightWrist,LeftWrist,1
+008,Parkinson's,PD,73,65,168,65,female,right,False,False,No effect,RightWrist,LeftWrist,8
+009,Parkinson's,PD,47,35,184,85,male,left,False,False,Unknown,LeftWrist,RightWrist,12
+010,Parkinson's,PD,56,47,187,77,male,right,False,False,Unknown,RightWrist,LeftWrist,9
+011,Other Movement Disorders,DD,51,45,183,77,male,right,False,False,No effect,RightWrist,LeftWrist,6
+012,Parkinson's,PD,52,51,189,88,male,right,False,False,Unknown,RightWrist,LeftWrist,1
+013,Parkinson's,PD,64,59,178,90,male,right,True,False,Worsening,RightWrist,LeftWrist,5
+014,Parkinson's,PD,72,57,162,54,female,right,False,False,Unknown,RightWrist,LeftWrist,15
+015,Atypical Parkinsonism,DD,64,59,158,69,female,left,False,False,Unknown,LeftWrist,RightWrist,5
+016,Other Movement Disorders,DD,69,69,180,92,male,right,True,True,Worsening,RightWrist,LeftWrist,0
+017,Multiple Sclerosis,DD,51,45,195,105,male,right,False,False,Unknown,RightWrist,LeftWrist,6
+018,Atypical Parkinsonism,DD,54,50,180,68,female,right,False,False,Worsening,RightWrist,LeftWrist,4
+019,Parkinson's,PD,64,53,180,83,male,right,True,False,Unknown,RightWrist,LeftWrist,11
+020,Parkinson's,PD,71,69,176,79,male,left,False,False,Unknown,LeftWrist,RightWrist,2
+021,Healthy,HC,64,64,184,105,male,left,False,False,Unknown,LeftWrist,RightWrist,0
+022,Parkinson's,PD,57,51,174,73,female,right,False,False,Unknown,RightWrist,LeftWrist,6
+023,Other Movement Disorders,DD,56,49,178,83,female,right,False,False,Unknown,RightWrist,LeftWrist,7
+024,Other Movement Disorders,DD,68,65,170,77,male,right,False,False,Unknown,RightWrist,LeftWrist,3
+025,Parkinson's,PD,71,69,159,49,female,right,False,False,No effect,RightWrist,LeftWrist,2
+026,Parkinson's,PD,74,72,180,80,male,right,False,False,Unknown,RightWrist,LeftWrist,2
+027,Healthy,HC,76,76,175,79,female,left,False,False,Unknown,LeftWrist,RightWrist,0
+028,Parkinson's,PD,67,57,185,100,male,right,False,False,No effect,RightWrist,LeftWrist,10
+029,Parkinson's,PD,48,33,175,70,male,right,False,False,No effect,RightWrist,LeftWrist,15
+030,Parkinson's,PD,61,60,189,106,male,right,True,True,No effect,RightWrist,LeftWrist,1
+031,Parkinson's,PD,70,65,183,112,male,right,False,False,Unknown,RightWrist,LeftWrist,5
+032,Atypical Parkinsonism,DD,77,69,176,79,male,right,False,False,Unknown,RightWrist,LeftWrist,8
+033,Parkinson's,PD,77,75,183,101,male,left,False,False,Unknown,LeftWrist,RightWrist,2
+034,Healthy,HC,51,51,160,79,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+035,Other Movement Disorders,DD,72,50,168,104,male,right,True,True,Improvement,RightWrist,LeftWrist,22
+036,Multiple Sclerosis,DD,40,24,183,75,male,right,True,True,No effect,RightWrist,LeftWrist,16
+037,Other Movement Disorders,DD,70,0,171,78,male,right,False,False,No effect,RightWrist,LeftWrist,70
+038,Parkinson's,PD,51,43,188,90,male,right,False,False,No effect,RightWrist,LeftWrist,8
+039,Parkinson's,PD,78,59,170,94,male,right,False,False,No effect,RightWrist,LeftWrist,19
+040,Parkinson's,PD,56,54,174,95,male,right,False,False,Unknown,RightWrist,LeftWrist,2
+041,Parkinson's,PD,64,56,192,98,male,right,False,False,Unknown,RightWrist,LeftWrist,8
+042,Other Movement Disorders,DD,80,80,165,78,female,right,True,True,No effect,RightWrist,LeftWrist,0
+043,Other Movement Disorders,DD,73,69,183,88,male,right,False,False,No effect,RightWrist,LeftWrist,4
+044,Multiple Sclerosis,DD,55,43,182,73,male,right,False,False,No effect,RightWrist,LeftWrist,12
+045,Healthy,HC,49,49,167,53,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+046,Healthy,HC,60,60,178,69,male,right,False,False,No effect,RightWrist,LeftWrist,0
+047,Parkinson's,PD,72,70,180,86,male,right,False,False,No effect,RightWrist,LeftWrist,2
+048,Parkinson's,PD,69,66,177,82,male,right,True,True,No effect,RightWrist,LeftWrist,3
+049,Parkinson's,PD,61,38,182,81,male,right,False,False,No effect,RightWrist,LeftWrist,23
+050,Other Movement Disorders,DD,45,37,174,56,female,right,False,False,Unknown,RightWrist,LeftWrist,8
+051,Parkinson's,PD,70,53,159,53,female,right,False,False,Unknown,RightWrist,LeftWrist,17
+052,Healthy,HC,49,49,185,89,male,left,False,False,No effect,LeftWrist,RightWrist,0
+053,Parkinson's,PD,70,58,169,61,female,right,False,False,No effect,RightWrist,LeftWrist,12
+054,Healthy,HC,40,40,183,88,female,right,True,True,No effect,RightWrist,LeftWrist,0
+055,Parkinson's,PD,63,53,178,85,male,right,False,False,No effect,RightWrist,LeftWrist,10
+056,Parkinson's,PD,53,48,184,72,female,right,False,False,Unknown,RightWrist,LeftWrist,5
+057,Parkinson's,PD,75,71,160,58,male,right,False,False,Unknown,RightWrist,LeftWrist,4
+058,Other Movement Disorders,DD,60,48,173,64,male,right,False,False,Improvement,RightWrist,LeftWrist,12
+059,Parkinson's,PD,59,58,153,60,female,right,False,False,Unknown,RightWrist,LeftWrist,1
+060,Parkinson's,PD,53,47,177,73,male,right,True,True,Improvement,RightWrist,LeftWrist,6
+061,Parkinson's,PD,70,66,182,82,male,right,False,False,No effect,RightWrist,LeftWrist,4
+062,Healthy,HC,79,79,160,49,female,right,False,False,No effect,RightWrist,LeftWrist,0
+063,Parkinson's,PD,58,52,179,97,male,right,True,True,No effect,RightWrist,LeftWrist,6
+064,Atypical Parkinsonism,DD,58,55,175,122,male,right,False,False,Unknown,RightWrist,LeftWrist,3
+065,Parkinson's,PD,47,32,175,70,male,right,False,False,No effect,RightWrist,LeftWrist,15
+066,Essential Tremor,DD,64,6,172,88,male,right,False,False,Improvement,RightWrist,LeftWrist,58
+067,Parkinson's,PD,65,58,180,110,male,right,True,True,No effect,RightWrist,LeftWrist,7
+068,Parkinson's,PD,60,56,180,90,male,right,False,False,Unknown,RightWrist,LeftWrist,4
+069,Parkinson's,PD,57,53,152,65,female,right,False,False,Unknown,RightWrist,LeftWrist,4
+070,Essential Tremor,DD,78,60,155,60,female,right,False,False,No effect,RightWrist,LeftWrist,18
+071,Parkinson's,PD,46,33,184,110,male,right,False,False,Unknown,RightWrist,LeftWrist,13
+072,Essential Tremor,DD,62,27,180,99,male,right,False,False,No effect,RightWrist,LeftWrist,35
+073,Parkinson's,PD,49,37,167,74,male,right,False,False,No effect,RightWrist,LeftWrist,12
+074,Parkinson's,PD,83,72,165,62,female,right,False,False,Improvement,RightWrist,LeftWrist,11
+075,Other Movement Disorders,DD,66,36,170,80,female,left,False,False,No effect,LeftWrist,RightWrist,30
+076,Parkinson's,PD,66,60,178,108,male,right,False,False,No effect,RightWrist,LeftWrist,6
+077,Other Movement Disorders,DD,41,37,170,60,female,right,False,False,No effect,RightWrist,LeftWrist,4
+078,Healthy,HC,63,63,154,56,female,left,False,False,Unknown,LeftWrist,RightWrist,0
+079,Essential Tremor,DD,69,59,187,88,male,right,True,True,Unknown,RightWrist,LeftWrist,10
+080,Healthy,HC,71,71,170,68,female,left,False,False,Unknown,LeftWrist,RightWrist,0
+081,Healthy,HC,67,67,180,102,male,right,False,False,No effect,RightWrist,LeftWrist,0
+082,Parkinson's,PD,81,71,178,70,male,right,False,False,Unknown,RightWrist,LeftWrist,10
+083,Parkinson's,PD,75,66,170,81,female,right,False,False,No effect,RightWrist,LeftWrist,9
+084,Healthy,HC,90,90,180,80,male,left,False,False,Unknown,LeftWrist,RightWrist,0
+085,Parkinson's,PD,69,50,178,69,male,right,False,False,No effect,RightWrist,LeftWrist,19
+086,Parkinson's,PD,46,40,163,69,female,right,True,False,Unknown,RightWrist,LeftWrist,6
+087,Parkinson's,PD,56,52,203,140,male,right,True,False,No effect,RightWrist,LeftWrist,4
+088,Essential Tremor,DD,70,60,183,82,male,right,True,True,Improvement,RightWrist,LeftWrist,10
+089,Parkinson's,PD,69,67,187,94,male,right,False,False,No effect,RightWrist,LeftWrist,2
+090,Parkinson's,PD,73,71,173,97,male,right,True,True,No effect,RightWrist,LeftWrist,2
+091,Essential Tremor,DD,69,64,163,65,male,right,True,True,Unknown,RightWrist,LeftWrist,5
+092,Parkinson's,PD,55,48,192,85,male,right,True,True,Worsening,RightWrist,LeftWrist,7
+093,Parkinson's,PD,62,52,175,127,male,right,True,True,Improvement,RightWrist,LeftWrist,10
+094,Parkinson's,PD,69,67,186,91,male,right,True,True,No effect,RightWrist,LeftWrist,2
+095,Parkinson's,PD,77,76,156,53,female,right,False,False,No effect,RightWrist,LeftWrist,1
+096,Parkinson's,PD,70,62,175,83,male,right,False,False,Worsening,RightWrist,LeftWrist,8
+097,Healthy,HC,67,67,170,124,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+098,Multiple Sclerosis,DD,59,0,192,115,male,right,False,False,Unknown,RightWrist,LeftWrist,59
+099,Parkinson's,PD,68,45,185,88,male,right,False,False,Unknown,RightWrist,LeftWrist,23
+100,Essential Tremor,DD,49,39,187,90,male,right,False,False,No effect,RightWrist,LeftWrist,10
+101,Healthy,HC,58,58,166,60,female,right,False,False,No effect,RightWrist,LeftWrist,0
+102,Parkinson's,PD,80,64,171,93,male,right,True,True,No effect,RightWrist,LeftWrist,16
+103,Other Movement Disorders,DD,53,52,186,100,male,right,False,False,No effect,RightWrist,LeftWrist,1
+104,Essential Tremor,DD,63,59,173,63,male,right,False,False,Unknown,RightWrist,LeftWrist,4
+105,Parkinson's,PD,76,76,180,67,male,right,False,False,Unknown,RightWrist,LeftWrist,0
+106,Atypical Parkinsonism,DD,74,73,158,62,female,right,False,False,Unknown,RightWrist,LeftWrist,1
+107,Parkinson's,PD,49,37,165,100,female,right,False,False,No effect,RightWrist,LeftWrist,12
+108,Healthy,HC,61,61,165,63,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+109,Parkinson's,PD,79,73,170,70,male,right,False,False,No effect,RightWrist,LeftWrist,6
+110,Atypical Parkinsonism,DD,67,67,158,88,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+111,Other Movement Disorders,DD,46,42,163,76,female,right,False,False,Worsening,RightWrist,LeftWrist,4
+112,Essential Tremor,DD,64,64,161,56,female,right,True,True,Improvement,RightWrist,LeftWrist,0
+113,Parkinson's,PD,66,56,175,90,male,right,False,False,Worsening,RightWrist,LeftWrist,10
+114,Atypical Parkinsonism,DD,61,57,165,68,female,right,True,True,Unknown,RightWrist,LeftWrist,4
+115,Parkinson's,PD,57,56,183,86,male,right,True,True,Improvement,RightWrist,LeftWrist,1
+116,Parkinson's,PD,56,43,183,84,male,right,False,False,Unknown,RightWrist,LeftWrist,13
+117,Other Movement Disorders,DD,82,0,172,76,male,right,False,False,Unknown,RightWrist,LeftWrist,82
+118,Atypical Parkinsonism,DD,67,64,160,55,female,right,False,False,Unknown,RightWrist,LeftWrist,3
+119,Parkinson's,PD,54,47,172,80,male,right,False,False,Unknown,RightWrist,LeftWrist,7
+120,Parkinson's,PD,67,0,175,75,male,right,False,False,No effect,RightWrist,LeftWrist,67
+121,Healthy,HC,48,48,172,73,female,right,True,True,Unknown,RightWrist,LeftWrist,0
+122,Parkinson's,PD,72,60,178,63,male,right,True,True,No effect,RightWrist,LeftWrist,12
+123,Other Movement Disorders,DD,69,66,179,77,male,right,True,True,Worsening,RightWrist,LeftWrist,3
+124,Essential Tremor,DD,59,40,186,88,female,right,True,True,Unknown,RightWrist,LeftWrist,19
+125,Parkinson's,PD,52,50,175,100,male,right,False,False,Unknown,RightWrist,LeftWrist,2
+126,Essential Tremor,DD,63,53,170,81,male,right,False,False,No effect,RightWrist,LeftWrist,10
+127,Parkinson's,PD,51,48,168,105,female,right,False,False,Unknown,RightWrist,LeftWrist,3
+128,Parkinson's,PD,56,55,152,96,female,right,False,False,Unknown,RightWrist,LeftWrist,1
+129,Parkinson's,PD,70,67,190,99,male,right,False,False,No effect,RightWrist,LeftWrist,3
+130,Other Movement Disorders,DD,59,58,170,60,female,right,False,False,Unknown,RightWrist,LeftWrist,1
+131,Parkinson's,PD,75,65,172,86,male,right,False,False,Unknown,RightWrist,LeftWrist,10
+132,Healthy,HC,63,63,186,86,male,left,False,False,Unknown,LeftWrist,RightWrist,0
+133,Parkinson's,PD,68,66,172,105,female,right,True,True,No effect,RightWrist,LeftWrist,2
+134,Healthy,HC,48,48,184,90,male,right,False,False,Unknown,RightWrist,LeftWrist,0
+135,Parkinson's,PD,69,69,172,71,female,right,True,False,Unknown,RightWrist,LeftWrist,0
+136,Parkinson's,PD,63,62,170,100,female,right,False,False,Unknown,RightWrist,LeftWrist,1
+137,Other Movement Disorders,DD,69,63,175,76,male,right,True,True,Improvement,RightWrist,LeftWrist,6
+138,Other Movement Disorders,DD,55,55,169,70,female,right,False,False,No effect,RightWrist,LeftWrist,0
+139,Parkinson's,PD,70,64,176,64,male,right,False,False,Unknown,RightWrist,LeftWrist,6
+140,Other Movement Disorders,DD,54,38,173,63,female,right,False,False,No effect,RightWrist,LeftWrist,16
+141,Healthy,HC,64,64,179,77,male,right,False,False,Unknown,RightWrist,LeftWrist,0
+142,Multiple Sclerosis,DD,60,31,172,73,female,right,False,False,Unknown,RightWrist,LeftWrist,29
+143,Essential Tremor,DD,61,58,165,71,female,right,True,True,Improvement,RightWrist,LeftWrist,3
+144,Parkinson's,PD,49,40,195,92,male,right,False,False,No effect,RightWrist,LeftWrist,9
+145,Parkinson's,PD,70,63,186,104,male,right,False,False,No effect,RightWrist,LeftWrist,7
+146,Parkinson's,PD,71,68,186,89,male,right,True,False,Improvement,RightWrist,LeftWrist,3
+147,Parkinson's,PD,66,50,164,58,female,right,True,False,Unknown,RightWrist,LeftWrist,16
+148,Healthy,HC,80,80,169,77,male,right,False,False,No effect,RightWrist,LeftWrist,0
+149,Parkinson's,PD,72,68,178,74,male,right,True,True,No effect,RightWrist,LeftWrist,4
+150,Parkinson's,PD,58,54,170,63,female,right,False,False,Unknown,RightWrist,LeftWrist,4
+151,Parkinson's,PD,56,47,189,110,male,right,False,False,No effect,RightWrist,LeftWrist,9
+152,Healthy,HC,56,56,187,120,male,right,False,False,No effect,RightWrist,LeftWrist,0
+153,Healthy,HC,77,77,173,77,male,right,True,False,No effect,RightWrist,LeftWrist,0
+154,Parkinson's,PD,61,39,182,80,male,right,False,False,Unknown,RightWrist,LeftWrist,22
+155,Parkinson's,PD,51,45,170,100,male,right,False,False,Improvement,RightWrist,LeftWrist,6
+156,Parkinson's,PD,69,58,160,50,female,right,False,False,No effect,RightWrist,LeftWrist,11
+157,Parkinson's,PD,75,61,173,83,male,right,True,True,No effect,RightWrist,LeftWrist,14
+158,Atypical Parkinsonism,DD,79,75,169,60,male,right,False,False,Unknown,RightWrist,LeftWrist,4
+159,Parkinson's,PD,50,46,163,80,female,right,False,False,No effect,RightWrist,LeftWrist,4
+160,Healthy,HC,76,76,160,63,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+161,Other Movement Disorders,DD,70,67,190,95,male,right,False,False,No effect,RightWrist,LeftWrist,3
+162,Parkinson's,PD,46,35,168,69,female,right,False,False,Unknown,RightWrist,LeftWrist,11
+163,Parkinson's,PD,71,69,175,100,male,right,False,False,No effect,RightWrist,LeftWrist,2
+164,Other Movement Disorders,DD,68,42,178,85,male,right,False,False,Worsening,RightWrist,LeftWrist,26
+165,Healthy,HC,56,56,175,88,male,right,False,False,Unknown,RightWrist,LeftWrist,0
+166,Parkinson's,PD,75,67,175,85,male,right,False,False,No effect,RightWrist,LeftWrist,8
+167,Healthy,HC,58,58,162,46,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+168,Atypical Parkinsonism,DD,67,66,174,80,male,right,False,False,Unknown,RightWrist,LeftWrist,1
+169,Parkinson's,PD,56,51,180,82,female,right,True,True,Unknown,RightWrist,LeftWrist,5
+170,Parkinson's,PD,71,64,173,105,male,right,False,False,Unknown,RightWrist,LeftWrist,7
+171,Essential Tremor,DD,70,67,181,140,male,right,True,True,No effect,RightWrist,LeftWrist,3
+172,Parkinson's,PD,65,59,163,103,female,right,False,False,Unknown,RightWrist,LeftWrist,6
+173,Parkinson's,PD,78,67,175,60,female,right,False,False,No effect,RightWrist,LeftWrist,11
+174,Parkinson's,PD,66,64,173,86,male,right,False,False,No effect,RightWrist,LeftWrist,2
+175,Parkinson's,PD,61,51,168,80,female,right,True,True,No effect,RightWrist,LeftWrist,10
+176,Other Movement Disorders,DD,43,0,168,110,female,right,False,False,No effect,RightWrist,LeftWrist,43
+177,Healthy,HC,69,69,162,67,female,right,False,False,No effect,RightWrist,LeftWrist,0
+178,Other Movement Disorders,DD,41,0,174,66,female,left,True,True,No effect,LeftWrist,RightWrist,41
+179,Parkinson's,PD,75,65,177,80,male,right,False,False,No effect,RightWrist,LeftWrist,10
+180,Parkinson's,PD,73,49,160,73,female,right,False,False,No effect,RightWrist,LeftWrist,24
+181,Parkinson's,PD,67,51,153,53,male,right,False,False,No effect,RightWrist,LeftWrist,16
+182,Parkinson's,PD,66,60,182,100,male,right,True,True,No effect,RightWrist,LeftWrist,6
+183,Other Movement Disorders,DD,54,39,173,61,female,right,False,False,Improvement,RightWrist,LeftWrist,15
+184,Healthy,HC,54,54,176,67,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+185,Parkinson's,PD,72,63,171,92,male,left,True,True,Unknown,LeftWrist,RightWrist,9
+186,Parkinson's,PD,65,60,160,73,female,right,False,False,No effect,RightWrist,LeftWrist,5
+187,Parkinson's,PD,60,58,162,60,female,right,False,False,Unknown,RightWrist,LeftWrist,2
+188,Essential Tremor,DD,79,5,162,62,female,right,False,False,No effect,RightWrist,LeftWrist,74
+189,Parkinson's,PD,69,67,175,110,male,right,False,False,Unknown,RightWrist,LeftWrist,2
+190,Parkinson's,PD,67,57,167,48,female,right,False,False,Unknown,RightWrist,LeftWrist,10
+191,Other Movement Disorders,DD,56,48,173,68,female,right,True,True,Unknown,RightWrist,LeftWrist,8
+192,Parkinson's,PD,74,65,180,77,male,right,False,False,No effect,RightWrist,LeftWrist,9
+193,Healthy,HC,40,40,183,78,male,right,False,False,Unknown,RightWrist,LeftWrist,0
+194,Parkinson's,PD,53,50,178,98,male,right,True,True,Improvement,RightWrist,LeftWrist,3
+195,Multiple Sclerosis,DD,57,0,182,87,male,right,False,False,Unknown,RightWrist,LeftWrist,57
+196,Other Movement Disorders,DD,69,63,174,76,male,right,True,True,Worsening,RightWrist,LeftWrist,6
+197,Parkinson's,PD,77,75,185,78,male,right,False,False,Unknown,RightWrist,LeftWrist,2
+198,Parkinson's,PD,65,59,184,90,male,right,True,True,Worsening,RightWrist,LeftWrist,6
+199,Healthy,HC,70,70,170,85,male,right,False,False,No effect,RightWrist,LeftWrist,0
+200,Essential Tremor,DD,54,51,182,100,male,right,True,True,No effect,RightWrist,LeftWrist,3
+201,Parkinson's,PD,48,46,159,57,female,right,False,False,No effect,RightWrist,LeftWrist,2
+202,Parkinson's,PD,56,31,193,95,male,right,False,False,Unknown,RightWrist,LeftWrist,25
+203,Healthy,HC,88,88,168,56,female,left,False,False,Unknown,LeftWrist,RightWrist,0
+204,Healthy,HC,56,56,175,88,male,right,False,False,Unknown,RightWrist,LeftWrist,0
+205,Healthy,HC,78,78,170,75,female,right,False,False,No effect,RightWrist,LeftWrist,0
+206,Parkinson's,PD,61,58,175,69,male,right,True,False,No effect,RightWrist,LeftWrist,3
+207,Other Movement Disorders,DD,78,45,173,94,female,right,False,False,Improvement,RightWrist,LeftWrist,33
+208,Parkinson's,PD,67,57,180,77,male,right,True,True,Unknown,RightWrist,LeftWrist,10
+209,Other Movement Disorders,DD,48,47,161,68,female,right,True,True,Improvement,RightWrist,LeftWrist,1
+210,Parkinson's,PD,61,37,182,83,male,right,True,True,No effect,RightWrist,LeftWrist,24
+211,Parkinson's,PD,69,53,168,69,male,left,True,True,No effect,LeftWrist,RightWrist,16
+212,Healthy,HC,71,71,165,92,female,right,False,False,No effect,RightWrist,LeftWrist,0
+213,Other Movement Disorders,DD,69,56,168,65,female,right,False,False,Unknown,RightWrist,LeftWrist,13
+214,Healthy,HC,76,76,160,64,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+215,Parkinson's,PD,70,62,165,75,male,right,False,False,Unknown,RightWrist,LeftWrist,8
+216,Parkinson's,PD,78,73,172,70,male,right,False,False,Unknown,RightWrist,LeftWrist,5
+217,Parkinson's,PD,73,65,182,85,male,right,False,False,No effect,RightWrist,LeftWrist,8
+218,Parkinson's,PD,57,52,180,110,male,right,False,False,No effect,RightWrist,LeftWrist,5
+219,Parkinson's,PD,72,60,180,85,male,right,False,False,No effect,RightWrist,LeftWrist,12
+220,Parkinson's,PD,74,64,175,72,male,right,True,True,Unknown,RightWrist,LeftWrist,10
+221,Parkinson's,PD,56,47,175,81,male,right,False,False,Unknown,RightWrist,LeftWrist,9
+222,Essential Tremor,DD,85,82,178,80,male,left,False,False,No effect,LeftWrist,RightWrist,3
+223,Parkinson's,PD,65,60,165,64,female,right,True,False,Worsening,RightWrist,LeftWrist,5
+224,Other Movement Disorders,DD,51,51,167,63,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+225,Multiple Sclerosis,DD,67,62,174,89,female,right,True,True,No effect,RightWrist,LeftWrist,5
+226,Parkinson's,PD,54,47,183,102,male,right,False,False,Unknown,RightWrist,LeftWrist,7
+227,Healthy,HC,65,65,55,59,female,right,False,False,No effect,RightWrist,LeftWrist,0
+228,Parkinson's,PD,70,57,156,60,female,right,True,False,No effect,RightWrist,LeftWrist,13
+229,Healthy,HC,68,68,179,100,male,right,False,False,No effect,RightWrist,LeftWrist,0
+230,Healthy,HC,70,70,160,65,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+231,Healthy,HC,52,52,168,109,female,right,False,False,No effect,RightWrist,LeftWrist,0
+232,Healthy,HC,54,54,172,78,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+233,Parkinson's,PD,73,67,180,78,male,right,False,False,Unknown,RightWrist,LeftWrist,6
+234,Parkinson's,PD,68,60,170,90,male,right,False,False,Worsening,RightWrist,LeftWrist,8
+235,Parkinson's,PD,78,58,172,73,male,right,False,False,Worsening,RightWrist,LeftWrist,20
+236,Parkinson's,PD,81,76,178,80,male,right,False,False,No effect,RightWrist,LeftWrist,5
+237,Parkinson's,PD,60,0,168,70,female,right,False,False,No effect,RightWrist,LeftWrist,60
+238,Atypical Parkinsonism,DD,61,54,165,110,male,right,False,False,Unknown,RightWrist,LeftWrist,7
+239,Parkinson's,PD,83,73,175,75,male,right,False,False,Unknown,RightWrist,LeftWrist,10
+240,Parkinson's,PD,78,75,173,85,male,right,True,True,Unknown,RightWrist,LeftWrist,3
+241,Other Movement Disorders,DD,82,75,178,78,male,right,True,False,Unknown,RightWrist,LeftWrist,7
+242,Parkinson's,PD,59,0,175,105,male,right,False,False,Unknown,RightWrist,LeftWrist,59
+243,Parkinson's,PD,48,36,165,105,female,right,False,False,Unknown,RightWrist,LeftWrist,12
+244,Parkinson's,PD,53,51,183,110,male,right,False,False,Unknown,RightWrist,LeftWrist,2
+245,Parkinson's,PD,63,48,168,70,female,right,True,False,Unknown,RightWrist,LeftWrist,15
+246,Parkinson's,PD,77,62,183,82,male,right,False,False,No effect,RightWrist,LeftWrist,15
+247,Healthy,HC,68,68,180,88,male,right,False,False,Unknown,RightWrist,LeftWrist,0
+248,Parkinson's,PD,70,56,158,45,female,right,False,False,Unknown,RightWrist,LeftWrist,14
+249,Parkinson's,PD,64,61,165,71,female,right,True,False,Unknown,RightWrist,LeftWrist,3
+250,Healthy,HC,42,42,168,68,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+251,Healthy,HC,52,52,170,73,female,right,False,False,No effect,RightWrist,LeftWrist,0
+252,Parkinson's,PD,49,43,178,83,female,right,False,False,Unknown,RightWrist,LeftWrist,6
+253,Healthy,HC,61,61,162,86,female,left,False,False,Unknown,LeftWrist,RightWrist,0
+254,Healthy,HC,57,57,176,91,male,right,True,True,Unknown,RightWrist,LeftWrist,0
+255,Parkinson's,PD,77,69,184,83,male,right,False,False,No effect,RightWrist,LeftWrist,8
+256,Parkinson's,PD,54,48,172,79,female,right,True,False,No effect,RightWrist,LeftWrist,6
+257,Parkinson's,PD,78,76,180,90,male,right,False,False,No effect,RightWrist,LeftWrist,2
+258,Parkinson's,PD,66,59,188,97,male,right,True,True,No effect,RightWrist,LeftWrist,7
+259,Parkinson's,PD,62,52,185,111,male,right,False,False,Unknown,RightWrist,LeftWrist,10
+260,Parkinson's,PD,68,0,178,90,male,right,False,False,Unknown,RightWrist,LeftWrist,68
+261,Parkinson's,PD,72,67,176,98,male,right,False,False,Unknown,RightWrist,LeftWrist,5
+262,Parkinson's,PD,68,55,172,68,male,right,False,False,Unknown,RightWrist,LeftWrist,13
+263,Parkinson's,PD,54,46,191,98,male,left,False,False,No effect,LeftWrist,RightWrist,8
+264,Parkinson's,PD,59,53,190,108,male,right,False,False,No effect,RightWrist,LeftWrist,6
+265,Parkinson's,PD,75,68,176,69,male,right,True,True,Improvement,RightWrist,LeftWrist,7
+266,Parkinson's,PD,75,75,175,90,male,left,True,True,No effect,LeftWrist,RightWrist,0
+267,Parkinson's,PD,73,70,166,103,female,right,False,False,Unknown,RightWrist,LeftWrist,3
+268,Parkinson's,PD,46,43,183,97,female,right,False,False,No effect,RightWrist,LeftWrist,3
+269,Parkinson's,PD,85,65,154,50,female,left,True,True,No effect,LeftWrist,RightWrist,20
+270,Parkinson's,PD,58,56,170,67,female,right,True,False,No effect,RightWrist,LeftWrist,2
+271,Parkinson's,PD,74,69,200,100,male,right,True,True,No effect,RightWrist,LeftWrist,5
+272,Healthy,HC,70,70,170,70,female,right,True,False,Unknown,RightWrist,LeftWrist,0
+273,Other Movement Disorders,DD,51,48,179,93,female,right,False,False,Unknown,RightWrist,LeftWrist,3
+274,Parkinson's,PD,67,57,170,75,male,right,False,False,No effect,RightWrist,LeftWrist,10
+275,Essential Tremor,DD,64,63,185,83,male,right,True,True,Improvement,RightWrist,LeftWrist,1
+276,Other Movement Disorders,DD,42,14,178,62,female,right,True,False,Unknown,RightWrist,LeftWrist,28
+277,Parkinson's,PD,53,52,190,87,male,right,False,False,No effect,RightWrist,LeftWrist,1
+278,Essential Tremor,DD,61,19,176,91,male,right,True,True,Unknown,RightWrist,LeftWrist,42
+279,Parkinson's,PD,69,64,191,92,male,right,False,False,Unknown,RightWrist,LeftWrist,5
+280,Atypical Parkinsonism,DD,77,73,162,65,female,right,False,False,Unknown,RightWrist,LeftWrist,4
+281,Parkinson's,PD,71,68,170,100,male,right,False,False,Unknown,RightWrist,LeftWrist,3
+282,Parkinson's,PD,78,60,175,68,male,right,False,False,Unknown,RightWrist,LeftWrist,18
+283,Healthy,HC,61,61,170,103,female,right,False,False,No effect,RightWrist,LeftWrist,0
+284,Healthy,HC,83,83,180,77,male,right,False,False,Unknown,RightWrist,LeftWrist,0
+285,Healthy,HC,79,79,169,68,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+286,Parkinson's,PD,55,47,185,77,male,right,False,False,Unknown,RightWrist,LeftWrist,8
+287,Other Movement Disorders,DD,44,43,167,68,female,left,False,False,Unknown,LeftWrist,RightWrist,1
+288,Other Movement Disorders,DD,48,48,172,79,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+289,Parkinson's,PD,84,78,180,71,male,right,False,False,Unknown,RightWrist,LeftWrist,6
+290,Parkinson's,PD,75,54,173,60,female,left,False,False,Unknown,LeftWrist,RightWrist,21
+291,Atypical Parkinsonism,DD,66,65,175,86,male,right,True,True,Unknown,RightWrist,LeftWrist,1
+292,Parkinson's,PD,81,72,165,55,female,right,False,False,Unknown,RightWrist,LeftWrist,9
+293,Parkinson's,PD,79,73,160,53,female,right,True,False,Unknown,RightWrist,LeftWrist,6
+294,Healthy,HC,62,62,157,89,female,right,False,False,No effect,RightWrist,LeftWrist,0
+295,Healthy,HC,64,64,170,79,male,right,False,False,No effect,RightWrist,LeftWrist,0
+296,Parkinson's,PD,63,62,189,95,male,left,False,False,Improvement,LeftWrist,RightWrist,1
+297,Other Movement Disorders,DD,65,60,167,50,female,right,False,False,Worsening,RightWrist,LeftWrist,5
+298,Other Movement Disorders,DD,67,58,169,131,female,right,True,True,Improvement,RightWrist,LeftWrist,9
+299,Parkinson's,PD,59,53,172,72,male,right,False,False,Unknown,RightWrist,LeftWrist,6
+300,Parkinson's,PD,65,60,183,95,male,right,False,False,Unknown,RightWrist,LeftWrist,5
+301,Multiple Sclerosis,DD,54,52,183,88,male,right,False,False,Unknown,RightWrist,LeftWrist,2
+302,Essential Tremor,DD,82,70,170,110,male,right,True,True,Unknown,RightWrist,LeftWrist,12
+303,Parkinson's,PD,74,64,188,84,male,right,False,False,No effect,RightWrist,LeftWrist,10
+304,Atypical Parkinsonism,DD,64,62,172,90,male,right,False,False,No effect,RightWrist,LeftWrist,2
+305,Parkinson's,PD,47,47,196,110,male,right,False,False,No effect,RightWrist,LeftWrist,0
+306,Parkinson's,PD,74,64,172,90,male,right,False,False,Unknown,RightWrist,LeftWrist,10
+307,Parkinson's,PD,42,37,193,90,male,right,False,False,Unknown,RightWrist,LeftWrist,5
+308,Healthy,HC,40,40,183,88,female,right,True,True,No effect,RightWrist,LeftWrist,0
+309,Parkinson's,PD,63,62,190,104,male,right,False,False,Worsening,RightWrist,LeftWrist,1
+310,Other Movement Disorders,DD,60,59,172,90,female,right,False,False,Improvement,RightWrist,LeftWrist,1
+311,Healthy,HC,66,66,163,62,female,right,False,False,No effect,RightWrist,LeftWrist,0
+312,Parkinson's,PD,58,46,175,82,female,right,True,True,Worsening,RightWrist,LeftWrist,12
+313,Parkinson's,PD,63,56,183,82,male,right,False,False,Worsening,RightWrist,LeftWrist,7
+314,Other Movement Disorders,DD,52,0,176,80,male,right,True,True,Unknown,RightWrist,LeftWrist,52
+315,Other Movement Disorders,DD,56,47,173,68,female,right,True,True,Unknown,RightWrist,LeftWrist,9
+316,Parkinson's,PD,63,62,169,70,female,left,False,False,No effect,LeftWrist,RightWrist,1
+317,Other Movement Disorders,DD,52,50,167,68,female,right,False,False,No effect,RightWrist,LeftWrist,2
+318,Other Movement Disorders,DD,85,75,176,60,female,right,True,True,No effect,RightWrist,LeftWrist,10
+319,Healthy,HC,54,54,178,94,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+320,Healthy,HC,72,72,162,57,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+321,Other Movement Disorders,DD,66,0,162,62,female,right,False,False,Unknown,RightWrist,LeftWrist,66
+322,Parkinson's,PD,59,0,184,98,male,right,False,False,Unknown,RightWrist,LeftWrist,59
+323,Parkinson's,PD,71,58,170,94,male,right,False,False,Unknown,RightWrist,LeftWrist,13
+324,Parkinson's,PD,72,68,165,79,female,right,False,False,Unknown,RightWrist,LeftWrist,4
+325,Parkinson's,PD,73,53,172,63,male,right,True,False,Unknown,RightWrist,LeftWrist,20
+326,Other Movement Disorders,DD,63,55,190,100,male,right,False,False,Unknown,RightWrist,LeftWrist,8
+327,Parkinson's,PD,68,65,186,82,male,right,False,False,Unknown,RightWrist,LeftWrist,3
+328,Parkinson's,PD,78,75,175,92,male,right,False,False,No effect,RightWrist,LeftWrist,3
+329,Healthy,HC,61,61,167,71,female,right,False,False,No effect,RightWrist,LeftWrist,0
+330,Essential Tremor,DD,72,67,183,97,male,right,True,True,No effect,RightWrist,LeftWrist,5
+331,Parkinson's,PD,53,47,183,110,male,right,False,False,Worsening,RightWrist,LeftWrist,6
+332,Parkinson's,PD,49,38,178,86,male,right,False,False,Unknown,RightWrist,LeftWrist,11
+333,Parkinson's,PD,69,64,191,92,male,right,False,False,Unknown,RightWrist,LeftWrist,5
+334,Other Movement Disorders,DD,77,68,160,72,female,right,True,False,No effect,RightWrist,LeftWrist,9
+335,Healthy,HC,67,67,167,63,female,right,True,True,Unknown,RightWrist,LeftWrist,0
+336,Parkinson's,PD,82,78,160,58,female,right,False,False,No effect,RightWrist,LeftWrist,4
+337,Healthy,HC,55,55,169,70,female,right,True,False,No effect,RightWrist,LeftWrist,0
+338,Parkinson's,PD,65,59,178,102,male,right,False,False,Unknown,RightWrist,LeftWrist,6
+339,Parkinson's,PD,50,47,171,113,female,right,False,False,Worsening,RightWrist,LeftWrist,3
+340,Essential Tremor,DD,78,67,162,78,female,right,True,True,Unknown,RightWrist,LeftWrist,11
+341,Parkinson's,PD,76,61,152,53,female,right,False,False,Unknown,RightWrist,LeftWrist,15
+342,Parkinson's,PD,72,69,189,92,male,right,False,False,Unknown,RightWrist,LeftWrist,3
+343,Parkinson's,PD,53,51,182,86,male,right,True,False,No effect,RightWrist,LeftWrist,2
+344,Parkinson's,PD,75,0,194,87,male,right,False,False,Unknown,RightWrist,LeftWrist,75
+345,Parkinson's,PD,64,59,175,86,male,left,True,True,No effect,LeftWrist,RightWrist,5
+346,Parkinson's,PD,50,42,183,92,male,right,False,False,Unknown,RightWrist,LeftWrist,8
+347,Parkinson's,PD,67,63,174,100,male,right,True,True,Unknown,RightWrist,LeftWrist,4
+348,Parkinson's,PD,67,0,180,83,male,right,False,False,Unknown,RightWrist,LeftWrist,67
+349,Parkinson's,PD,81,70,173,75,male,right,True,True,Improvement,RightWrist,LeftWrist,11
+350,Essential Tremor,DD,52,20,165,48,female,right,False,False,Unknown,RightWrist,LeftWrist,32
+351,Parkinson's,PD,85,80,177,75,male,right,False,False,Unknown,RightWrist,LeftWrist,5
+352,Parkinson's,PD,55,45,172,80,female,right,True,False,No effect,RightWrist,LeftWrist,10
+353,Parkinson's,PD,64,58,185,122,male,right,False,False,No effect,RightWrist,LeftWrist,6
+354,Parkinson's,PD,74,67,175,90,male,right,False,False,Unknown,RightWrist,LeftWrist,7
+355,Parkinson's,PD,80,77,179,84,male,right,False,False,Unknown,RightWrist,LeftWrist,3
+356,Parkinson's,PD,76,73,176,106,male,right,False,False,No effect,RightWrist,LeftWrist,3
+357,Parkinson's,PD,74,71,173,75,male,right,True,True,Unknown,RightWrist,LeftWrist,3
+358,Parkinson's,PD,68,66,187,85,male,right,False,False,No effect,RightWrist,LeftWrist,2
+359,Other Movement Disorders,DD,71,62,174,69,male,right,False,False,Worsening,RightWrist,LeftWrist,9
+360,Parkinson's,PD,49,43,182,93,male,right,False,False,Improvement,RightWrist,LeftWrist,6
+361,Parkinson's,PD,55,53,164,58,female,right,True,False,Unknown,RightWrist,LeftWrist,2
+362,Parkinson's,PD,77,65,176,90,male,right,False,False,Unknown,RightWrist,LeftWrist,12
+363,Parkinson's,PD,62,60,168,65,male,right,False,False,Unknown,RightWrist,LeftWrist,2
+364,Parkinson's,PD,69,65,181,95,male,right,False,False,No effect,RightWrist,LeftWrist,4
+365,Parkinson's,PD,74,72,165,87,female,right,False,False,Unknown,RightWrist,LeftWrist,2
+366,Parkinson's,PD,70,68,187,85,male,right,False,False,No effect,RightWrist,LeftWrist,2
+367,Other Movement Disorders,DD,42,38,174,72,female,left,True,True,No effect,LeftWrist,RightWrist,4
+368,Parkinson's,PD,68,54,180,104,female,right,False,False,Unknown,RightWrist,LeftWrist,14
+369,Parkinson's,PD,66,57,178,90,male,left,False,False,No effect,LeftWrist,RightWrist,9
+370,Healthy,HC,85,85,176,77,male,right,False,False,No effect,RightWrist,LeftWrist,0
+371,Healthy,HC,48,48,177,67,female,right,True,False,Unknown,RightWrist,LeftWrist,0
+372,Parkinson's,PD,66,60,178,100,male,right,False,False,No effect,RightWrist,LeftWrist,6
+373,Other Movement Disorders,DD,53,51,163,60,female,right,False,False,Unknown,RightWrist,LeftWrist,2
+374,Parkinson's,PD,72,66,186,75,male,right,False,False,No effect,RightWrist,LeftWrist,6
+375,Parkinson's,PD,76,73,198,118,male,right,False,False,No effect,RightWrist,LeftWrist,3
+376,Parkinson's,PD,66,63,172,110,male,right,False,False,Unknown,RightWrist,LeftWrist,3
+377,Parkinson's,PD,58,48,180,68,male,right,True,True,Improvement,RightWrist,LeftWrist,10
+378,Parkinson's,PD,70,67,162,62,female,right,False,False,Unknown,RightWrist,LeftWrist,3
+379,Healthy,HC,81,81,184,84,male,right,False,False,Unknown,RightWrist,LeftWrist,0
+380,Parkinson's,PD,47,47,179,76,male,right,False,False,Unknown,RightWrist,LeftWrist,0
+381,Parkinson's,PD,71,58,180,63,male,right,False,False,Unknown,RightWrist,LeftWrist,13
+382,Essential Tremor,DD,72,22,185,130,male,right,True,True,Unknown,RightWrist,LeftWrist,50
+383,Parkinson's,PD,75,72,174,68,male,right,True,False,No effect,RightWrist,LeftWrist,3
+384,Parkinson's,PD,78,68,162,48,female,right,True,False,Worsening,RightWrist,LeftWrist,10
+385,Parkinson's,PD,55,51,160,60,female,right,True,True,No effect,RightWrist,LeftWrist,4
+386,Essential Tremor,DD,57,3,172,100,female,right,True,True,No effect,RightWrist,LeftWrist,54
+387,Parkinson's,PD,61,50,182,95,male,right,False,False,Unknown,RightWrist,LeftWrist,11
+388,Parkinson's,PD,68,67,179,72,female,right,False,False,No effect,RightWrist,LeftWrist,1
+389,Healthy,HC,67,67,158,70,female,right,True,True,No effect,RightWrist,LeftWrist,0
+390,Parkinson's,PD,63,43,165,120,male,right,True,True,Unknown,RightWrist,LeftWrist,20
+391,Healthy,HC,54,54,168,60,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+392,Parkinson's,PD,55,48,165,64,female,right,False,False,Improvement,RightWrist,LeftWrist,7
+393,Parkinson's,PD,54,51,160,59,female,right,False,False,No effect,RightWrist,LeftWrist,3
+394,Parkinson's,PD,64,58,181,102,male,right,False,False,No effect,RightWrist,LeftWrist,6
+395,Parkinson's,PD,54,53,180,100,female,right,True,True,No effect,RightWrist,LeftWrist,1
+396,Essential Tremor,DD,79,75,166,83,male,right,False,False,Unknown,RightWrist,LeftWrist,4
+397,Atypical Parkinsonism,DD,54,50,180,85,male,right,False,False,Worsening,RightWrist,LeftWrist,4
+398,Parkinson's,PD,75,75,165,90,male,right,True,True,Unknown,RightWrist,LeftWrist,0
+399,Other Movement Disorders,DD,55,54,179,85,male,right,False,False,Unknown,RightWrist,LeftWrist,1
+400,Parkinson's,PD,69,64,191,94,male,right,False,False,No effect,RightWrist,LeftWrist,5
+401,Parkinson's,PD,57,48,164,73,female,right,False,False,Unknown,RightWrist,LeftWrist,9
+402,Healthy,HC,80,80,177,92,male,right,True,False,Unknown,RightWrist,LeftWrist,0
+403,Parkinson's,PD,65,62,190,93,male,right,False,False,Unknown,RightWrist,LeftWrist,3
+404,Other Movement Disorders,DD,83,77,170,78,female,right,False,False,No effect,RightWrist,LeftWrist,6
+405,Parkinson's,PD,51,47,188,120,male,right,False,False,Improvement,RightWrist,LeftWrist,4
+406,Parkinson's,PD,58,49,178,85,male,right,True,True,No effect,RightWrist,LeftWrist,9
+407,Healthy,HC,52,52,182,97,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+408,Healthy,HC,44,44,167,50,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+409,Parkinson's,PD,79,79,172,86,female,right,False,False,No effect,RightWrist,LeftWrist,0
+410,Parkinson's,PD,63,61,158,61,female,right,False,False,No effect,RightWrist,LeftWrist,2
+411,Parkinson's,PD,59,45,178,85,male,right,True,False,Unknown,RightWrist,LeftWrist,14
+412,Parkinson's,PD,47,43,158,54,female,right,False,False,Worsening,RightWrist,LeftWrist,4
+413,Parkinson's,PD,66,58,181,104,male,right,False,False,No effect,RightWrist,LeftWrist,8
+414,Other Movement Disorders,DD,69,67,180,77,male,left,False,False,Unknown,LeftWrist,RightWrist,2
+415,Parkinson's,PD,55,44,165,70,female,right,False,False,Unknown,RightWrist,LeftWrist,11
+416,Healthy,HC,72,72,168,63,female,right,False,False,No effect,RightWrist,LeftWrist,0
+417,Parkinson's,PD,78,60,186,83,male,left,True,False,Unknown,LeftWrist,RightWrist,18
+418,Parkinson's,PD,78,70,178,85,male,right,False,False,Unknown,RightWrist,LeftWrist,8
+419,Healthy,HC,65,65,182,98,male,right,False,False,No effect,RightWrist,LeftWrist,0
+420,Healthy,HC,57,57,153,112,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+421,Multiple Sclerosis,DD,49,47,168,71,female,right,False,False,Unknown,RightWrist,LeftWrist,2
+422,Parkinson's,PD,57,42,181,124,male,right,False,False,Unknown,RightWrist,LeftWrist,15
+423,Essential Tremor,DD,50,20,162,74,female,right,True,True,Improvement,RightWrist,LeftWrist,30
+424,Parkinson's,PD,55,54,181,85,male,right,False,False,Unknown,RightWrist,LeftWrist,1
+425,Parkinson's,PD,51,50,182,181,male,right,True,False,Unknown,RightWrist,LeftWrist,1
+426,Parkinson's,PD,74,73,174,80,male,right,False,False,No effect,RightWrist,LeftWrist,1
+427,Healthy,HC,50,50,170,59,female,right,True,False,Unknown,RightWrist,LeftWrist,0
+428,Parkinson's,PD,67,53,187,70,male,right,False,False,Worsening,RightWrist,LeftWrist,14
+429,Essential Tremor,DD,82,50,178,111,male,right,False,False,Improvement,RightWrist,LeftWrist,32
+430,Parkinson's,PD,66,63,160,72,female,right,True,True,No effect,RightWrist,LeftWrist,3
+431,Parkinson's,PD,50,38,169,74,male,right,False,False,No effect,RightWrist,LeftWrist,12
+432,Multiple Sclerosis,DD,60,32,158,58,female,right,False,False,Unknown,RightWrist,LeftWrist,28
+433,Parkinson's,PD,79,69,167,56,female,right,False,False,Unknown,RightWrist,LeftWrist,10
+434,Other Movement Disorders,DD,75,0,162,52,female,right,False,False,No effect,RightWrist,LeftWrist,75
+435,Parkinson's,PD,78,59,170,90,male,right,False,False,Unknown,RightWrist,LeftWrist,19
+436,Healthy,HC,75,75,173,84,male,right,False,False,Unknown,RightWrist,LeftWrist,0
+437,Parkinson's,PD,65,65,173,100,male,right,False,False,No effect,RightWrist,LeftWrist,0
+438,Multiple Sclerosis,DD,43,30,173,85,male,right,False,False,Improvement,RightWrist,LeftWrist,13
+439,Other Movement Disorders,DD,69,57,179,60,male,left,False,False,Unknown,LeftWrist,RightWrist,12
+440,Parkinson's,PD,69,57,176,86,male,right,False,False,Unknown,RightWrist,LeftWrist,12
+441,Parkinson's,PD,65,63,179,86,male,right,False,False,No effect,RightWrist,LeftWrist,2
+442,Parkinson's,PD,67,58,165,50,female,right,False,False,No effect,RightWrist,LeftWrist,9
+443,Parkinson's,PD,69,63,179,81,male,right,False,False,Unknown,RightWrist,LeftWrist,6
+444,Healthy,HC,42,42,170,62,female,right,False,False,No effect,RightWrist,LeftWrist,0
+445,Essential Tremor,DD,45,45,165,53,female,right,False,False,Improvement,RightWrist,LeftWrist,0
+446,Parkinson's,PD,63,60,165,77,female,right,True,False,Unknown,RightWrist,LeftWrist,3
+447,Parkinson's,PD,73,55,187,89,male,right,True,True,No effect,RightWrist,LeftWrist,18
+448,Parkinson's,PD,56,53,190,102,male,right,True,True,Worsening,RightWrist,LeftWrist,3
+449,Healthy,HC,45,45,194,109,male,right,True,True,No effect,RightWrist,LeftWrist,0
+450,Other Movement Disorders,DD,59,0,186,83,male,right,False,False,Unknown,RightWrist,LeftWrist,59
+451,Other Movement Disorders,DD,47,42,162,76,female,right,False,False,Improvement,RightWrist,LeftWrist,5
+452,Parkinson's,PD,62,54,186,90,male,right,True,False,Improvement,RightWrist,LeftWrist,8
+453,Other Movement Disorders,DD,48,0,164,59,female,right,False,False,Unknown,RightWrist,LeftWrist,48
+454,Parkinson's,PD,73,66,168,66,female,right,False,False,Unknown,RightWrist,LeftWrist,7
+455,Healthy,HC,60,60,175,100,female,right,False,False,Unknown,RightWrist,LeftWrist,0
+456,Parkinson's,PD,73,70,176,87,male,right,False,False,Unknown,RightWrist,LeftWrist,3
+457,Healthy,HC,69,69,167,92,female,right,False,False,No effect,RightWrist,LeftWrist,0
+458,Parkinson's,PD,51,47,169,51,female,right,True,True,No effect,RightWrist,LeftWrist,4
+459,Healthy,HC,81,81,184,84,male,right,False,False,Unknown,RightWrist,LeftWrist,0
+460,Parkinson's,PD,67,65,165,71,female,right,False,False,Unknown,RightWrist,LeftWrist,2
+461,Parkinson's,PD,78,75,169,60,male,right,True,True,Unknown,RightWrist,LeftWrist,3
+462,Other Movement Disorders,DD,58,0,160,75,female,right,False,False,Unknown,RightWrist,LeftWrist,58
+463,Healthy,HC,65,65,180,90,male,right,False,False,No effect,RightWrist,LeftWrist,0
+464,Parkinson's,PD,51,36,184,68,male,right,False,False,No effect,RightWrist,LeftWrist,15
+465,Parkinson's,PD,65,62,175,80,male,right,True,False,No effect,RightWrist,LeftWrist,3
+466,Healthy,HC,84,84,172,74,female,right,True,True,No effect,RightWrist,LeftWrist,0
+467,Parkinson's,PD,57,55,190,100,male,right,False,False,Improvement,RightWrist,LeftWrist,2
+468,Parkinson's,PD,76,73,198,118,male,right,False,False,No effect,RightWrist,LeftWrist,3
+469,Parkinson's,PD,54,44,165,67,female,right,False,False,Unknown,RightWrist,LeftWrist,10
